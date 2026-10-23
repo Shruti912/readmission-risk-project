@@ -6,7 +6,7 @@ Independent Study project: ML-based readmission risk prediction with SHAP explai
 UCI Diabetes 130-US Hospitals (1999-2008):
 https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008
 
-Download diabetic_data.csv and IDS_mapping.csv into data/raw/ (data files are not stored in this repo).
+Raw files are included in data/raw/. Cleaned and feature-engineered versions are in data/processed/.
 
 ## Structure
 - notebooks/  analysis notebooks
