@@ -1,0 +1,25 @@
+patient,risk_percentile,actual,direction,factor,value,shap
+High-risk patient,99.5,readmitted within 30 days,raises risk,discharge_disposition,Discharged/transferred to another rehab fac including rehab units of a hospital .,1.032
+High-risk patient,99.5,readmitted within 30 days,raises risk,diag_1_3,434,0.284
+High-risk patient,99.5,readmitted within 30 days,raises risk,age_mid,65,0.04
+High-risk patient,99.5,readmitted within 30 days,raises risk,prior_visits,1,0.03
+High-risk patient,99.5,readmitted within 30 days,raises risk,diag_2_group,Diabetes,0.03
+High-risk patient,99.5,readmitted within 30 days,lowers risk,diag_3_3,401,-0.09
+High-risk patient,99.5,readmitted within 30 days,lowers risk,payer_code,MC,-0.068
+High-risk patient,99.5,readmitted within 30 days,lowers risk,race,AfricanAmerican,-0.043
+Typical patient,50.0,not readmitted,raises risk,diag_1_group,Circulatory,0.04
+Typical patient,50.0,not readmitted,raises risk,payer_code,Unknown,0.035
+Typical patient,50.0,not readmitted,raises risk,n_active_meds,1,0.028
+Typical patient,50.0,not readmitted,raises risk,diag_3_3,285,0.028
+Typical patient,50.0,not readmitted,raises risk,diag_2_group,Diabetes,0.027
+Typical patient,50.0,not readmitted,lowers risk,discharge_disposition,Discharged to home,-0.228
+Typical patient,50.0,not readmitted,lowers risk,medical_specialty,Surgery-Cardiovascular/Thoracic,-0.093
+Typical patient,50.0,not readmitted,lowers risk,diag_1_3,414,-0.074
+Low-risk patient,0.5,not readmitted,raises risk,age_mid,75,0.062
+Low-risk patient,0.5,not readmitted,raises risk,labs_per_day,13.5,0.012
+Low-risk patient,0.5,not readmitted,raises risk,procs_per_day,0.0,0.01
+Low-risk patient,0.5,not readmitted,raises risk,metformin,No,0.006
+Low-risk patient,0.5,not readmitted,raises risk,A1Cresult,Not tested,0.004
+Low-risk patient,0.5,not readmitted,lowers risk,discharge_disposition,Discharged to home,-0.246
+Low-risk patient,0.5,not readmitted,lowers risk,diag_1_3,786,-0.24
+Low-risk patient,0.5,not readmitted,lowers risk,meds_per_day,0.5,-0.186
