@@ -1,0 +1,13 @@
+feature,label,mean_abs_shap
+discharge_disposition,Discharge destination,0.243
+diag_1_3,"Primary diagnosis (ICD-9, 3-digit)",0.108
+diag_3_3,"Tertiary diagnosis (ICD-9, 3-digit)",0.066
+diag_2_3,"Secondary diagnosis (ICD-9, 3-digit)",0.06
+number_inpatient,Prior inpatient stays,0.057
+payer_code,Payer code,0.056
+age_mid,Age,0.051
+prior_visits,Prior visits (all types),0.051
+inpatient_x_los,Prior inpatient stays x length of stay,0.049
+n_active_meds,Active diabetes medications,0.049
+time_in_hospital,Length of stay,0.042
+num_medications,Number of medications,0.027

@@ -1,0 +1,9 @@
+model,feature_set,test_auc,ci_low,ci_high,pr_auc
+Logistic Regression,Original,0.651,0.637,0.67,0.17
+Random Forest,Original,0.664,0.649,0.682,0.187
+XGBoost (tuned),Original,0.658,0.643,0.676,0.182
+Ensemble,Original,0.664,0.649,0.683,0.185
+Logistic Regression,Improved,0.653,0.638,0.671,0.17
+Random Forest,Improved,0.662,0.648,0.679,0.189
+XGBoost (tuned),Improved,0.662,0.646,0.678,0.185
+Ensemble,Improved,0.665,0.651,0.681,0.186

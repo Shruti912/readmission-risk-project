@@ -1,0 +1,8 @@
+feature_group,n_features,mean_auc,std
+All features,44,0.647,0.01
+All except utilization history,40,0.631,0.005
+Admission and discharge context,5,0.619,0.008
+Clinical severity,6,0.576,0.004
+Utilization history,4,0.555,0.01
+Demographics,3,0.547,0.002
+Diabetes management,8,0.538,0.01

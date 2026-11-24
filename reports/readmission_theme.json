@@ -1,0 +1,48 @@
+{
+  "name": "Readmission Healthcare",
+  "dataColors": ["#0F6CBD", "#12B5A6", "#F5A524", "#E5484D", "#7C5CFC", "#64748B", "#0B2545", "#9CC9F5"],
+  "background": "#FFFFFF",
+  "foreground": "#0B2545",
+  "tableAccent": "#0F6CBD",
+  "good": "#2FB380",
+  "neutral": "#F5A524",
+  "bad": "#E5484D",
+  "maximum": "#0F6CBD",
+  "center": "#9CC9F5",
+  "minimum": "#E6F0FA",
+  "textClasses": {
+    "callout": { "fontSize": 28, "fontFace": "Segoe UI Semibold", "color": "#0B2545" },
+    "title": { "fontSize": 13, "fontFace": "Segoe UI Semibold", "color": "#0B2545" },
+    "header": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#0B2545" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#475569" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [{
+          "fontColor": { "solid": { "color": "#0B2545" } },
+          "fontSize": 13,
+          "fontFamily": "Segoe UI Semibold"
+        }],
+        "background": [{
+          "show": true,
+          "color": { "solid": { "color": "#FFFFFF" } },
+          "transparency": 0
+        }],
+        "border": [{
+          "show": true,
+          "color": { "solid": { "color": "#E2E8F0" } },
+          "radius": 10
+        }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{
+          "color": { "solid": { "color": "#F3F6FA" } },
+          "transparency": 0
+        }]
+      }
+    }
+  }
+}
