@@ -1,0 +1,4 @@
+risk_band,patients,readmitted,rate_pct,share_of_readmissions_pct
+Low,9798,616,6.29,49.0
+Medium,2800,320,11.43,25.5
+High,1400,321,22.93,25.5
